@@ -51,5 +51,49 @@ public class MainActivity extends AppCompatActivity {
                 findViewById(R.id.jabko12)
         };
 
+        for (ImageView jablko : jablka) {
+            jablko.setOnClickListener(v -> {
+                punkty++;
+                punktyText.setText(String.valueOf(punkty));
+                pokazJablko();
+            });
+        }
+
+        startGame();
+    }
+
+    private void startGame() {
+        new CountDownTimer(30000, 1000) {
+            @Override
+            public void onTick(long millisUntilFinished) {
+                czasText.setText(String.valueOf(millisUntilFinished / 1000));
+            }
+
+            @Override
+            public void onFinish() {
+                czasText.setText("0");
+                handler.removeCallbacks(runnable);
+                for (ImageView jablko : jablka) {
+                    jablko.setVisibility(View.INVISIBLE);
+                }
+            }
+        }.start();
+
+        runnable = new Runnable() {
+            @Override
+            public void run() {
+                pokazJablko();
+                handler.postDelayed(this, 1000);
+            }
+        };
+        handler.post(runnable);
+    }
+
+    private void pokazJablko() {
+        for (ImageView jablko : jablka) {
+            jablko.setVisibility(View.INVISIBLE);
+        }
+        int index = random.nextInt(jablka.length);
+        jablka[index].setVisibility(View.VISIBLE);
     }
 }
