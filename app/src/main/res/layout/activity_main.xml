@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+
+    <TextView
+        android:id="@+id/Tytul"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Gra Jabuszka"
+        android:textSize="50dp"
+        android:layout_marginTop="10dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/pozostalytext"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="Pozostały czas:"
+        android:textSize="30dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/Tytul" />
+
+    <TextView
+        android:id="@+id/punktytext"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="Punkty:"
+        android:textSize="30dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/pozostalytext" />
+
+    <TextView
+        android:id="@+id/czas"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="10dp"
+        android:layout_marginTop="10dp"
+        android:text="00:00"
+        android:textSize="30dp"
+        app:layout_constraintStart_toEndOf="@+id/pozostalytext"
+        app:layout_constraintTop_toBottomOf="@+id/Tytul" />
+
+    <TextView
+        android:id="@+id/punkty"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="10dp"
+        android:layout_marginTop="10dp"
+        android:text="0"
+        android:textSize="30dp"
+        app:layout_constraintStart_toEndOf="@+id/punktytext"
+        app:layout_constraintTop_toBottomOf="@+id/pozostalytext" />
+
+    <androidx.gridlayout.widget.GridLayout
+        android:layout_width="404dp"
+        android:layout_height="466dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tetmajer">
+
+        <ImageView
+            android:id="@+id/imageView"
+            android:layout_width="137dp"
+            android:layout_height="155dp"
+            app:srcCompat="@drawable/apple" />
+
+        <ImageView
+            android:id="@+id/jabko2"
+            android:layout_width="137dp"
+            android:layout_height="155dp"
+            app:srcCompat="@drawable/apple" />
+
+        <ImageView
+            android:id="@+id/jabko3"
+            android:layout_width="137dp"
+            android:layout_height="155dp"
+            app:layout_column="2"
+            app:layout_row="0"
+            app:srcCompat="@drawable/apple" />
+
+        <ImageView
+            android:id="@+id/jabko4"
+            android:layout_width="137dp"
+            android:layout_height="155dp"
+            app:layout_column="0"
+            app:layout_row="1"
+            app:srcCompat="@drawable/apple" />
+
+        <ImageView
+            android:id="@+id/jabko8"
+            android:layout_width="137dp"
+            android:layout_height="155dp"
+            app:layout_column="1"
+            app:layout_row="1"
+            app:srcCompat="@drawable/apple" />
+
+        <ImageView
+            android:id="@+id/jabko9"
+            android:layout_width="137dp"
+            android:layout_height="155dp"
+            app:layout_column="2"
+            app:layout_row="1"
+            app:srcCompat="@drawable/apple" />
+
+        <ImageView
+            android:id="@+id/jabko10"
+            android:layout_width="137dp"
+            android:layout_height="155dp"
+            app:layout_column="0"
+            app:layout_row="2"
+            app:srcCompat="@drawable/apple" />
+
+        <ImageView
+            android:id="@+id/jabko11"
+            android:layout_width="137dp"
+            android:layout_height="155dp"
+            app:layout_column="1"
+            app:layout_row="2"
+            app:srcCompat="@drawable/apple" />
+
+        <ImageView
+            android:id="@+id/jabko12"
+            android:layout_width="137dp"
+            android:layout_height="155dp"
+            app:layout_column="2"
+            app:layout_row="2"
+            app:srcCompat="@drawable/apple" />
+    </androidx.gridlayout.widget.GridLayout>
+
+    <TextView
+        android:id="@+id/tetmajer"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/punkty" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
